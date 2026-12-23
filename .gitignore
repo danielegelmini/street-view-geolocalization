@@ -1,0 +1,11 @@
+data/raw/
+data/classify/
+data/metadata/original-datasets/
+data/metadata/places-classification/
+outputs/checkpoints/
+outputs/logs/
+*.pth.tar
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/

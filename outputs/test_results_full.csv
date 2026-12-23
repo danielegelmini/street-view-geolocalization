@@ -1,0 +1,4 @@
+model,images,acc@1km,acc@5km,acc@25km,acc@100km,median_km
+Multi-head,10076,0.14,2.97,15.02,30.99,359.6
+Multi-head + MP-16,10076,0.15,3.07,16.47,33.35,307.4
+Multi-head + MP-16 + CBAM,10076,0.16,3.11,16.55,33.94,300.4

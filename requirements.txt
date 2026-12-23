@@ -1,0 +1,13 @@
+geopandas
+kagglehub
+matplotlib
+numpy
+pandas
+Pillow
+pytest
+requests
+s2sphere
+timm
+torch
+torchvision
+tqdm

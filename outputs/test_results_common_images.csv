@@ -1,0 +1,5 @@
+model,images,acc@1km,acc@5km,acc@25km,acc@100km,median_km
+Single head,6145,0.03,1.58,12.76,28.71,389.5
+Multi-head,6145,0.11,2.72,14.84,31.24,356.9
+Multi-head + MP-16,6145,0.1,2.96,16.75,34.11,304.2
+Multi-head + MP-16 + CBAM,6145,0.11,3.01,16.84,34.55,295.2
